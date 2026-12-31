@@ -1,0 +1,10 @@
+x=0.2 Nest: formula 0.393051705524076   independent 0.393051705524073
+x=0.2 Near: formula 0.411634754038109   independent 0.411634754037743
+x=0.6 Nest: formula -0.304326745226059   independent -0.304326745226059
+x=0.6 Near: formula -0.220488210946153   independent -0.220488210946153
+x->1:  -F*ln(sqrt(2)/e)+gamma)/e  should tend to 1, e=-ln x
+  e=0.1: Nest 0.990788   Near 0.943053
+  e=0.03: Nest 0.997891   Near 0.986518
+  e=0.01: Nest 0.999430   Near 0.996326
+  e=0.003: Nest 0.999859   Near 0.999089
+  e=0.001: Nest 0.999960   Near 0.999739

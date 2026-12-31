@@ -1,0 +1,17 @@
+Jump: theta = 0.75502077017415  |x2| = 0.506991742502657  predicted amplitude 0.0127617
+    n=60: error/theta^n = 0.0190185   from x2 alone = 0.0127617
+    n=100: error/theta^n = 0.013096   from x2 alone = 0.0127617
+    n=150: error/theta^n = 0.0127602   from x2 alone = 0.0127617
+    n=200: error/theta^n = 0.0127606   from x2 alone = 0.0127617
+Half: theta = 0.459692012206163  |x2| = 0.687174727834549  predicted amplitude 0.491061
+    n=20: error/theta^n = -0.441536   from x2 alone = -0.423974
+    n=30: error/theta^n = 0.184627   from x2 alone = 0.18439
+    n=40: error/theta^n = 0.477133   from x2 alone = 0.476869
+Nest: theta = 0.47079983801127  |x2| = 0.727183037704237  predicted amplitude 0.0496704
+    n=20: error/theta^n = -0.0295103   from x2 alone = -0.0496704
+    n=30: error/theta^n = -0.0447167   from x2 alone = -0.0496704
+    n=40: error/theta^n = -0.0502119   from x2 alone = -0.0496704
+Near: theta = 0.418737377505964  |x2| = 0.755826469316081  predicted amplitude 0.703125
+    n=20: error/theta^n = 0.17363   from x2 alone = 0.184818
+    n=30: error/theta^n = 0.189794   from x2 alone = 0.235774
+    n=40: error/theta^n = -0.601516   from x2 alone = -0.571881
