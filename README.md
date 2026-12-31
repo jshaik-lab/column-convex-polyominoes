@@ -3,7 +3,7 @@
 Paper, code and saved outputs for *Locally constrained column-convex polyominoes: asymptotics and non-D-finiteness of
 area generating functions*, by Juharasha Shaik.
 
-**Status:** draft. The proofs have not been independently reviewed.
+**Status:** preprint, not yet peer reviewed.
 
 - `paper/` — `main.tex`, `main.pdf`
 - `scripts/` — programs cited in the paper
@@ -28,6 +28,17 @@ Floating-point checks (not proofs):
     python3 scripts/polyomino_half_check.py      # formula for F, Half
     python3 scripts/polyomino_theta.py
     python3 scripts/polyomino_theta_check.py
+
+## Citation
+```bibtex
+@misc{shaik2026columnconvex,
+  author = {Shaik, Juharasha},
+  title  = {Locally constrained column-convex polyominoes: asymptotics and non-{D}-finiteness of area generating functions},
+  year   = {2026},
+  note   = {Preprint},
+  url    = {https://github.com/jshaik-lab/column-convex-polyominoes}
+}
+```
 
 ## Licence
 The code in `scripts/` and the saved outputs in `outputs/` are released under the MIT licence (`LICENSE`).
