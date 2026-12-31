@@ -3,7 +3,7 @@
 Paper, code and saved outputs for *Locally constrained column-convex polyominoes: asymptotics and non-D-finiteness of
 area generating functions*, by Juharasha Shaik.
 
-**Status:** preprint, not yet peer reviewed.
+**Status:** preprint.
 
 - `paper/` — `main.tex`, `main.pdf`
 - `scripts/` — programs cited in the paper
