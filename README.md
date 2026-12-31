@@ -28,3 +28,7 @@ Floating-point checks (not proofs):
     python3 scripts/polyomino_half_check.py      # formula for F, Half
     python3 scripts/polyomino_theta.py
     python3 scripts/polyomino_theta_check.py
+
+## Licence
+The code in `scripts/` and the saved outputs in `outputs/` are released under the MIT licence (`LICENSE`).
+The paper in `paper/` is not covered by it: © 2026 Juharasha Shaik, all rights reserved.
